@@ -1,0 +1,82 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Local application data
+uploads/
+data/
+logs/
+exports/
+*.log
+
+# AI model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Runtime files and credentials
+.runtime/
+*.dpapi
+*.err
+
+# Temporary testing files
+pytest-temp-*/
+.coverage
+htmlcov/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
